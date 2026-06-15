@@ -1,0 +1,9 @@
+{
+  "os": {"name": "Ubuntu 24.04 LTS", "distro": "ubuntu", "version": "24.04", "architecture": "amd64", "kernel_version": "6.8.0", "cgroups_version": "v2", "init_system": "systemd"},
+  "cpu": {"vendor": "GenuineIntel", "model": "Intel Xeon", "sockets": 1, "cores": 16, "threads": 32, "flags": ["avx", "avx2", "aes", "fma"]},
+  "memory": {"total_bytes": 137438953472, "available_bytes": 103079215104, "swap_total_bytes": 0, "total_gib": 128, "available_gib": 96, "used_gib": 32, "swap_total_gib": 0, "swap_enabled": false, "memory_pressure": {"status": "unknown"}, "available_memory_known": true},
+  "disk": {"root_filesystem": "ext4", "total_bytes": 1099511627776, "free_bytes": 858993459200, "nvme_detected": true},
+  "gpus": [{"vendor": "NVIDIA", "model": "RTX 4090-class GPU", "count": 1, "vram_bytes": 25769803776, "dedicated_vram_gib": 24, "memory_type": "dedicated", "acceleration_api": "CUDA", "production_k8s_gpu_suitable": true, "driver_version": "550.54", "cuda_available": true}],
+  "runtime": {"containerd": {"installed": true, "version": "containerd 1.7", "suitable_for_local_dev": true, "suitable_for_production_k8s_node": true}, "kubernetes_cri": {"available": true, "socket": "/run/containerd/containerd.sock", "runtime": "containerd"}, "nvidia_container_toolkit": {"installed": true, "suitable_for_local_dev": true, "suitable_for_production_k8s_node": true}, "docker_installed": false, "containerd_installed": true, "containerd_version": "containerd 1.7", "containerd_cri_available": true, "podman_installed": false, "nvidia_container_toolkit_installed": true, "nvidia_runtime_available": true, "suitable_for_local_dev": true, "suitable_for_production_k8s_node": true},
+  "kubernetes": {"kubectl_installed": true, "kubelet_installed": true, "kubeadm_installed": true, "crictl_installed": true, "nvidia_device_plugin_detected": true, "gpu_operator_detected": true, "node_feature_discovery_detected": true}
+}

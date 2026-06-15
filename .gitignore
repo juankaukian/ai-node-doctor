@@ -1,0 +1,33 @@
+bin/
+.gocache/
+.gomodcache/
+.DS_Store
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Build and test output
+dist/
+build/
+coverage.out
+coverage.html
+*.test
+*.prof
+*.pprof
+
+# Local editor / OS files
+.idea/
+.vscode/
+Thumbs.db
+
+# Temporary generated reports
+*.tmp
+tmp/

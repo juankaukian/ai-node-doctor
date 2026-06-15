@@ -1,0 +1,81 @@
+{
+  "os": {
+    "name": "macOS",
+    "distro": "darwin",
+    "version": "14.5",
+    "architecture": "arm64",
+    "kernel_version": "23.5.0",
+    "cgroups_version": "not-applicable",
+    "init_system": "launchd"
+  },
+  "cpu": {
+    "vendor": "Apple",
+    "model": "Apple M2 Max",
+    "sockets": 1,
+    "cores": 12,
+    "threads": 12,
+    "flags": ["neon"]
+  },
+  "memory": {
+    "total_bytes": 34359738368,
+    "available_bytes": 12884901888,
+    "swap_total_bytes": 2147483648,
+    "swap_used_bytes": 536870912,
+    "total_gib": 32,
+    "available_gib": 12,
+    "used_gib": 20,
+    "swap_total_gib": 2,
+    "swap_used_gib": 0.5,
+    "swap_enabled": true,
+    "memory_pressure": {"status": "normal", "details": "System-wide memory free percentage: 35%"},
+    "unified_memory": true,
+    "available_memory_known": true
+  },
+  "disk": {
+    "root_filesystem": "apfs",
+    "total_bytes": 1099511627776,
+    "free_bytes": 536870912000,
+    "nvme_detected": true
+  },
+  "gpus": [
+    {
+      "vendor": "Apple",
+      "model": "Apple M2 Max integrated GPU",
+      "count": 1,
+      "shared_memory_gib": 32,
+      "memory_type": "unified",
+      "acceleration_api": "Metal",
+      "production_k8s_gpu_suitable": false,
+      "metal_available": true,
+      "notes": [
+        "Apple Silicon uses unified memory shared with system RAM.",
+        "Apple Silicon is good for local inference but not suitable as a production Kubernetes GPU worker accelerator."
+      ]
+    }
+  ],
+  "runtime": {
+    "docker": {"installed": true, "version": "Docker version 25.0.0", "suitable_for_local_dev": true, "suitable_for_production_k8s_node": false},
+    "docker_desktop": {"installed": true, "version": "Docker version 25.0.0", "suitable_for_local_dev": true, "suitable_for_production_k8s_node": false},
+    "kubernetes_cri": {"available": false},
+    "docker_installed": true,
+    "docker_version": "Docker version 25.0.0",
+    "docker_desktop_detected": true,
+    "containerd_installed": false,
+    "containerd_cri_available": false,
+    "podman_installed": false,
+    "nvidia_container_toolkit_installed": false,
+    "nvidia_runtime_available": false,
+    "suitable_for_local_dev": true,
+    "suitable_for_production_k8s_node": false
+  },
+  "kubernetes": {
+    "kubectl_installed": true,
+    "kubectl_version": "Client Version: v1.29.0",
+    "kubelet_installed": false,
+    "kubeadm_installed": false,
+    "crictl_installed": false,
+    "nvidia_device_plugin_detected": false,
+    "gpu_operator_detected": false,
+    "node_feature_discovery_detected": false
+  }
+}
